@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GiftWeb - Ucapan Spesial</title>
+
+  <!-- FONT -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <h2 class="logo">💖 GiftWeb</h2>
+  <a href="#pricing" class="btn">Lihat Paket</a>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <h1 id="typing"></h1>
+    <p>Ucapan digital estetik untuk ulang tahun, anniversary, dan momen spesial 💖</p>
+    
+    <div class="hero-btn">
+      <a href="#preview" class="cta">Lihat Contoh</a>
+      <a href="#pricing" class="cta-outline">Pesan Sekarang</a>
+    </div>
+  </div>
+</section>
+
+<!-- PREVIEW -->
+<section class="preview" id="preview">
+  <h2>✨ Contoh Ucapan</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <img src="assets/images/ulangtahun.jpg" alt="Ucapan Ulang Tahun">
+      <p>🎂 Ulang Tahun</p>
+    </div>
+
+    <div class="card">
+      <img src="assets/images/anniversary.jpg" alt="Anniversary">
+      <p>💑 Anniversary</p>
+    </div>
+
+    <div class="card">
+      <img src="assets/images/wisuda.jpg" alt="COMMINGSOON">
+      <p>COMMINGSOON</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="pricing" id="pricing">
+  <h2>💎 Paket Harga</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>Basic</h3>
+      <p class="price">Rp10K</p>
+      <ul>
+        <li>Design sederhana</li>
+        <li>1 foto</li>
+      </ul>
+      <button onclick="orderWA('Basic')">Pesan Sekarang</button>
+    </div>
+
+    <div class="card highlight">
+      <h3>Standard ⭐</h3>
+      <p class="price">Rp20K</p>
+      <ul>
+        <li>Animasi + musik</li>
+        <li>3 foto</li>
+      </ul>
+      <button onclick="orderWA('Standard')">Paling Laris</button>
+    </div>
+
+    <div class="card">
+      <h3>Premium</h3>
+      <p class="price">Rp35K</p>
+      <ul>
+        <li>Full custom</li>
+        <li>Video + efek</li>
+      </ul>
+      <button onclick="orderWA('Premium')">Pesan Sekarang</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- ORDER -->
+<section class="order" id="order">
+  <h2>📦 Cara Order</h2>
+
+  <div class="steps">
+    <div>1️⃣ Pilih paket</div>
+    <div>2️⃣ Kirim data (nama, foto, pesan)</div>
+    <div>3️⃣ Bayar</div>
+    <div>4️⃣ Terima hasil 🎉</div>
+  </div>
+</section>
+
+<!-- TESTIMONI -->
+<section class="testimoni">
+  <h2>⭐ Kata Mereka</h2>
+
+  <div class="grid">
+    <div class="card">"Bagus banget, pacar aku sampai nangis 😭💖"</div>
+    <div class="card">"Cepat dan hasilnya estetik banget!"</div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <h2>💬 Mau bikin ucapan sekarang?</h2>
+  <p>Klik tombol di bawah dan langsung chat admin</p>
+  <button onclick="orderWA('Custom')">Chat WhatsApp</button>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 GiftWeb | Dibuat dengan 💖</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
